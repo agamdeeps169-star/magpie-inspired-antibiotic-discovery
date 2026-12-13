@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+torch
+transformers
+biopython
+rdkit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+requests
+pypdf
+python-dotenv
+umap-learn
+matplotlib
+seaborn
